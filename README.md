@@ -1,69 +1,59 @@
-TRACE://ME
+# TRACE://ME
 
-A cybersecurity awareness demo that reveals how much information a website can access from your browser and device.
+> **See what your browser reveals.**
 
-About
+A browser-based cybersecurity awareness demo that reveals the information websites can access from your device.
 
-TRACE://ME features a retro terminal-style interface that reveals browser, device, network, and location information.
+---
 
-It also includes an optional camera feature that captures one photo, displays it with a pixelated effect, and then discards it.
+### ◈ Features
 
-Features
+- **Network Information** — IP address, ISP, and location.
+- **Device Detection** — Device, operating system, CPU, and GPU.
+- **Browser Details** — Browser information and fingerprint.
+- **Camera Demo** — Optional camera interaction with pixelated effects.
+- **Terminal Experience** — Retro interface, typing animations, and sound effects.
 
-Displays IP address and approximate location.
+### ◈ Built With
 
-Detects device and browser information.
+HTML · CSS · JavaScript · Web Audio API
 
-Shows screen details and browser fingerprint.
+### ◈ Getting Started
 
-Optional camera feature.
+Clone the repository:
 
-Retro terminal design with typing effects and sound.
+```bash
+git clone <your-repository-url>
+cd <your-project-folder>
+```
 
-No personal information is stored by the project.
+Run locally:
 
-Technologies Used
-
-HTML
-
-CSS
-
-JavaScript
-
-Web Audio API
-
-getUserMedia API
-
-Getting Started
-
-Download or clone the repository.
-
-Make sure the sound file is in the same folder as index.html.
-
-Open index.html in your browser.
-
-To run locally:
-
+```bash
 python -m http.server 8000
+```
 
-Visit http://localhost:8000.
+Open `http://localhost:8000` in your browser.
 
-Hosting
+### ◈ Configuration
 
-You can host TRACE://ME for free using GitHub Pages:
+Available settings in `index.html`:
 
-Open your repository settings.
+| Setting | Purpose |
+|---|---|
+| `CAMERA_PRANK` | Toggle camera feature |
+| `GEO_ENABLED` | Toggle IP lookup |
+| `SLOW` | Typing speed |
+| `TYPE_SOUND` | Typing sound file |
 
-Go to Pages.
+### ◈ Privacy
 
-Select your main branch and root folder.
+Information is displayed in the visitor's browser. The project does not store personal information or upload captured photos. External services are used for IP and location lookups.
 
-Save.
+### ◈ Disclaimer
 
-Privacy
+TRACE://ME is an educational project designed to promote cybersecurity awareness and online privacy.
 
-Information is displayed in the visitor's browser and is not stored by the project. External services are used for IP and location lookups. Camera access requires permission, and captured images are not uploaded.
+---
 
-Disclaimer
-
-This project is for educational and cybersecurity awareness purposes only. Use it responsibly.
+**TRACE://ME** · Educational Cybersecurity Project
